@@ -1,0 +1,1 @@
+import{h as a,c as r,s as t,a as o}from"./highlightCurrentPage-ekClHR1A.js";import{s}from"./showEmptyState-BRMYayK0.js";document.addEventListener("DOMContentLoaded",()=>{a()});const e=document.querySelector(".js-fav-list");r(t.favouriteArray,e);t.favouriteArray.length===0&&s("favourite");e.addEventListener("click",o);

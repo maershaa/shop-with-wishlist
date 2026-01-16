@@ -1,0 +1,1 @@
+import{h as t,c as o,a as s,g as d}from"./highlightCurrentPage-ekClHR1A.js";document.querySelector(".js-search");const e=document.querySelector(".js-goods-list");document.addEventListener("DOMContentLoaded",()=>{t()});o(d,e);e.addEventListener("click",s);
